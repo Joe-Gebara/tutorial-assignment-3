@@ -19,7 +19,7 @@ cursor.execute("INSERT INTO grades VALUES (1, 101, 85)")
 cursor.execute("INSERT INTO grades VALUES (1, 102, 92)")
 cursor.execute("INSERT INTO grades VALUES (2, 101, 78)")
 
-# we inserted some students and we are ready to compute the maximum garde and the average grade
+# we inserted some students and we are ready to compute the maximum grade and the average grade
 
 db.commit()
 
